@@ -10,4 +10,6 @@ DNR Editor allows to specify these requirements on a Node-RED flow.
 # Node requirement
 To create a node requirement, click on Node Requirements. To edit existing node requirements or applying a requirement to a node, use the drop down menu next to the "Node Requirements" button. If a node on the canvas is selected, the selected requirement will be applied to that node. If no node is selected, a dialog will open allowing edit the existing requirement.
 
+![](https://snag.gy/dzvbOg.jpg)
+
 A node requirement currently supports the specification of location, available memory, available CPU cores and device name. While memory and cpu status are read from the system automatically, location and device name can be set manually. At runtime, the system will assess 
