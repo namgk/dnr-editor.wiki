@@ -13,3 +13,7 @@ To create a node requirement, click on Node Requirements. To edit existing node 
 ![](https://snag.gy/dzvbOg.jpg)
 
 A node requirement currently supports the specification of location, available memory, available CPU cores and device name. While memory and cpu status are read from the system automatically, location and device name can be set manually. At runtime, the system will assess 
+
+![](https://snag.gy/aUMkdA.jpg)
+
+Once a requirement is created, it is added to the drop down list and can be applied to one or more nodes at the same time by selecting all the nodes and click on the requirement from the drop down list.
