@@ -21,4 +21,6 @@ Click Deploy
 # On DNR Editor: device monitor
 GUI->Menu->DNR->Show devices
 
+You can hover on each device to see its current information such as free memory, location or number of cores.
+
 ![](https://snag.gy/a9VbUA.jpg)
