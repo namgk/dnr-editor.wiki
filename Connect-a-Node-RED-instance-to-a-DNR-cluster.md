@@ -21,3 +21,4 @@ Click Deploy
 # On DNR Editor: device monitor
 GUI->Menu->DNR->Show devices
 
+![](https://snag.gy/a9VbUA.jpg)
