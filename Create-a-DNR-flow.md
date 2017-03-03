@@ -24,3 +24,5 @@ Link requirements are simpler than node requirements, there are 4 fixed type of 
 Link requirements are necessary in distributed version of Node RED due to one node can be deployed into multiple machine, creating more than one instance of it at runtime. The link requirements specify how these node instances communicate. For example, a 1-1 link between two nodes means at runtime, one specific node instance of source node should only send data to another specific node instance of destination node. A 1-N link  means the instances of destination node should get data from only one particular instance of source node without mixing.
 
 To apply link requirement, just select (click on) a link and choose the corresponding link requirement from the drop down menu.
+
+![](https://snag.gy/LSTobF.jpg)
